@@ -1,0 +1,42 @@
+{
+  "name": "crossborder-scout",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CrossBorder Scout — GTIN-based Taiwan ↔ Japan Amazon price comparison",
+  "workspaces": [
+    "packages/shared",
+    "backend",
+    "extension"
+  ],
+  "scripts": {
+    "build": "npm run build -w @crossborder-scout/shared && npm run build --workspaces --if-present",
+    "build:shared": "npm run build -w @crossborder-scout/shared",
+    "build:backend": "npm run build -w backend",
+    "build:extension": "npm run build -w extension",
+    "dev:backend": "npm run dev -w backend",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "golden-set:validate": "tsx scripts/golden-set/validate-export.ts",
+    "install:all": "npm install",
+    "golden-set:sample": "tsx scripts/golden-set/run-sampling.ts",
+    "demo:e2e": "node scripts/e2e-demo/demo.mjs",
+    "test:pa-api": "tsx scripts/test-pa-api.ts",
+    "package:extension": "npm run build:extension && node scripts/package-extension.mjs",
+    "golden-set:merge": "tsx scripts/golden-set/import-export-csv.ts"
+  },
+  "dependencies": {
+    "@crossborder-scout/shared": "*"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.21.0",
+    "cheerio": "^1.0.0",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.21.0",
+    "globals": "^16.5.0",
+    "tsx": "^4.19.3",
+    "typescript-eslint": "^8.25.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

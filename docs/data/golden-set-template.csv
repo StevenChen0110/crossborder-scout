@@ -1,0 +1,4 @@
+dataset_version,record_id,tw_platform,tw_product_url,tw_sku_id,tw_title,tw_gtin,tw_gtin_source,expected_jp_asin,expected_jp_title,jp_gtin,jan_code,match_type,expected_match_result,voltage_tw,voltage_jp,voltage_warning_expected,warranty_note_expected,reviewer,review_date,notes
+v0.1,001,PChome,https://example.com/product/001,TW-SKU-001,示例商品名称,4901234567890,page_spec,EAN13,ASIN_PLACEHOLDER,日本商品标题示例,4901234567890,4901234567890,exact,match,110V,100V,true,平輸不保固台灣官方,,
+v0.1,002,momo,https://example.com/product/002,TW-SKU-002,无GTIN商品,,missing,,,no_gtin,,,no_match,,,,false,,
+v0.1,003,PChome,https://example.com/product/003,TW-SKU-003,多GTIN冲突示例,4901111111111|4902222222222,json_ld,ASIN_CONFLICT,,4901111111111,4901111111111,ambiguous,manual_review,110V,110V,false,,

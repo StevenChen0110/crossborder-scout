@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CrossBorder Scout</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>CrossBorder Scout</h1>
+      <p class="version">v<span id="version">—</span></p>
+      <label>
+        API 位址
+        <input id="apiBaseUrl" type="url" placeholder="http://localhost:3000" />
+      </label>
+      <button id="save" type="button">儲存</button>
+      <p id="status" class="status" hidden></p>
+      <section class="golden-section">
+        <h2>Golden Set 採樣</h2>
+        <p id="goldenCount" class="golden-count">已記錄 0 筆（上限 500）</p>
+        <button id="exportGolden" type="button" class="secondary">
+          匯出 Golden Set 紀錄
+        </button>
+        <button id="clearGolden" type="button" class="secondary danger">
+          清除紀錄
+        </button>
+        <p class="hint golden-hint">
+          商品頁會自動記錄 GTIN 擷取結果；快捷鍵
+          <kbd>⌘⇧G</kbd> / <kbd>Ctrl+Shift+G</kbd> 亦可匯出 CSV。
+        </p>
+      </section>
+      <p class="hint">瀏覽 PChome / momo 商品頁時，側邊卡片會自動顯示。</p>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

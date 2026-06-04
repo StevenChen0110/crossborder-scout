@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CrossBorder Scout</title>
+    <style>
+      body {
+        font-family: -apple-system, "Noto Sans TC", sans-serif;
+        line-height: 1.6;
+        max-width: 720px;
+        margin: 2rem auto;
+        padding: 0 1rem;
+        color: #0f172a;
+      }
+      h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+      .tagline { color: #475569; margin-bottom: 1.5rem; }
+      nav { margin: 1rem 0 2rem; font-size: 0.95rem; }
+      nav a { color: #2563eb; margin-right: 1rem; }
+      h2 { font-size: 1.1rem; margin-top: 2rem; scroll-margin-top: 1rem; }
+      p, li { font-size: 0.95rem; }
+      .cta {
+        display: inline-block;
+        margin-top: 0.5rem;
+        padding: 0.5rem 1rem;
+        background: #ff9900;
+        color: #111;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: 600;
+      }
+      hr { border: none; border-top: 1px solid #e2e8f0; margin: 2.5rem 0; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>CrossBorder Scout</h1>
+      <p class="tagline">
+        以 GTIN / JAN 精確對照日本 Amazon 價格，協助在 PChome 瀏覽時比較同款商品（Phase 0）。
+      </p>
+      <nav>
+        <a href="#privacy">隐私权政策</a>
+        <a href="https://github.com/stevenchen0110/crossborder-scout">GitHub 仓库</a>
+      </nav>
+      <p>
+        本页为 Chrome 扩展的公开主页与隐私政策托管页。安装扩展后，仅在您浏览的
+        <strong>PChome 商品页</strong>读取页面上的国际条码以请求比价 API。
+      </p>
+      <a
+        class="cta"
+        href="https://chrome.google.com/webstore"
+        rel="noopener noreferrer"
+        >Chrome 网上应用店（上架后更新链接）</a
+      >
+    </header>
+
+    <hr id="privacy" />
+
+    <section aria-labelledby="privacy-heading">
+      <h2 id="privacy-heading">CrossBorder Scout 隐私权政策</h2>
+      <p><strong>草案</strong> — 送审前须经法务确认。完整 Markdown 见仓库 <code>docs/privacy-policy.md</code>。</p>
+
+      <h2>收集范围</h2>
+      <ul>
+        <li>不收集姓名、Email 或精确位置。</li>
+        <li>仅读取您浏览中的商品页公开 GTIN / 商品编号以比价。</li>
+        <li>分析事件仅含站点、商品 ID、GTIN 哈希与事件类型（无 PII）。</li>
+      </ul>
+
+      <h2>用途与存储</h2>
+      <p>
+        用于日本 Amazon GTIN 对照与规则式风险提示。事件与反馈由运营方自架 API
+        写入本地 JSONL，扩展设定存于 Chrome 同步存储。
+      </p>
+
+      <h2>第三方</h2>
+      <p>
+        Amazon Product Advertising API（若已配置）及您访问的 PChome 页面；受各平台政策约束。
+      </p>
+
+      <h2>联络</h2>
+      <p>
+        请透过
+        <a href="https://github.com/stevenchen0110/crossborder-scout/issues">GitHub Issues</a>
+        联系维护者（正式信箱见送审材料）。
+      </p>
+
+      <p><small>最后更新：2026-06-04</small></p>
+    </section>
+  </body>
+</html>

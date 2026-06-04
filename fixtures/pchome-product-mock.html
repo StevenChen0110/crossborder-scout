@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CrossBorder Scout — PChome 商品頁 Mock</title>
+    <script>
+      if (!location.pathname.includes("/prod/")) {
+        history.replaceState(null, "", "/prod/MOCK-GTIN-001" + location.search);
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Mock 吹風機（本地測試）",
+        "sku": "MOCK-GTIN-001",
+        "gtin13": "4901234567894"
+      }
+    </script>
+  </head>
+  <body>
+    <main style="font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto">
+      <h1>PChome 商品頁 Mock</h1>
+      <p>供 CrossBorder Scout 擴充功能本地測試，無需連線 PChome。</p>
+      <p>GTIN（JSON-LD）：<strong>4901234567894</strong></p>
+      <p>請以本機 HTTP 伺服器開啟，例如：</p>
+      <pre>npx --yes http-server fixtures -p 8765 -c-1</pre>
+      <p>然後造訪 <code>http://127.0.0.1:8765/pchome-product-mock.html</code></p>
+    </main>
+  </body>
+</html>

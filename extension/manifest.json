@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "CrossBorder Scout",
+  "description": "GTIN-based Japan Amazon price comparison for PChome (Phase 0)",
+  "version": "0.1.0",
+  "homepage_url": "https://stevenchen0110.github.io/crossborder-scout/",
+  "privacy_policy": "https://stevenchen0110.github.io/crossborder-scout/#privacy",
+  "permissions": ["storage", "activeTab", "downloads"],
+  "host_permissions": [
+    "https://24h.pchome.com.tw/*",
+    "https://ecapi.pchome.com.tw/*",
+    "http://localhost:3000/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ],
+  "commands": {
+    "export-golden-set": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+G",
+        "mac": "Command+Shift+G"
+      },
+      "description": "匯出 Golden Set 紀錄（CSV）"
+    }
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://24h.pchome.com.tw/prod/*",
+        "http://127.0.0.1/*",
+        "http://localhost/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

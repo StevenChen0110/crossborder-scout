@@ -1,0 +1,32 @@
+node_modules/
+dist/
+build/
+.env
+.env.local
+.env.production
+backend/.env
+extension/.env.production
+*.log
+.DS_Store
+coverage/
+.turbo/
+*.tsbuildinfo
+
+# OS / editor
+.idea/
+.vscode/
+*.swp
+
+# Runtime data (feedback, analytics, exports)
+data/feedback/
+data/events/
+data/golden-set-reports/
+data/exports/
+reports/
+exports/
+*.csv.export
+
+# Extension build output is committed optionally; keep dist gitignored in dev
+extension/dist/
+backend/dist/
+packages/shared/dist/

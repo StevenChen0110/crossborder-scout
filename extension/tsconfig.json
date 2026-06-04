@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "lib": ["ES2022", "DOM"],
+    "noEmit": true,
+    "skipLibCheck": true,
+    "types": ["chrome"],
+    "paths": {
+      "@crossborder-scout/shared": ["../packages/shared/src/index.ts"]
+    }
+  },
+  "include": ["src/**/*"]
+}
